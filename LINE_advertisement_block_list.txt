@@ -8,7 +8,6 @@
 ||wlb.profile.line-scdn.net.line-apps.com.akadns.net^
 ||liffsdk.line-scdn.net^
 ||dm.slim01.jp^
-
 ||news-obs.line-scdn.net^
 ||sentry-uit.line-apps.com^
 ||sp2-campaign.line-scdn.net^
@@ -20,5 +19,10 @@
 ||wc.line-scdn.net^
 ||wallet-web-campaign.line-apps.com^
 ||gift.line.me^
+||a.line.me^
+||d.line-scdn.net^
+||ch-news.line-apps.com^
+||comtab-obs.line-scdn.net^
+||shopping.line.me^
 
 ||ymig.jp^
